@@ -3,308 +3,349 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Burger Zone</title>
-  <link rel="shortcut icon" href="images/logo-removebg-preview.png" type="image/x-icon">
+  <title>Burger Zone — Kebap &amp; Grill | Skopje</title>
+  <meta name="description" content="Burger Zone — Kebap &amp; Grill in Skopje. Burgers, kebap, drinks and extras. Two locations: Čair and Goce Delčev boulevard. Order on Wolt.">
+  <meta name="theme-color" content="#000000">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Burger Zone — Kebap &amp; Grill">
+  <meta property="og:description" content="Burgers, kebap &amp; grill in Skopje. Two locations, delivery on Wolt.">
+  <!-- TODO: VERIFY — og:image and og:url need the absolute production domain, e.g.
+       <meta property="og:url" content="https://DOMAIN/">
+       <meta property="og:image" content="https://DOMAIN/images/thumbs/featured-special.jpg"> -->
+
+  <link rel="icon" href="images/thumbs/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/thumbs/apple-touch-icon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&amp;family=Manrope:wght@400;600;700;800&amp;family=Unbounded:wght@500;700;900&amp;display=swap">
   <link rel="stylesheet" href="style.css">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 <body>
-  <nav class="main-nav">
-    <div class="nav-left">
-      <img src="images/logo.jpg" alt="Burger Zone Logo">
-    </div>
-    <div class="nav-right">
-      <img src="images/icons/albanian.png" alt="Albanian Flag" class="icons">
-      <img src="images/icons/macedonian.png" alt="Macedonian Flag" class="icons">
-      <img src="images/icons/english.png" alt="English Flag" class="icons">
-    </div>
-  </nav>
+  <a class="skip-link" href="#menu" data-i18n="a11y.skip">Skip to menu</a>
 
-  <h2 style="margin-left: 30px; margin-top: 20px; margin-bottom: 0px;">Featured Burgers</h2>
-
-  <div class="featured-swimlane">
-    <div class="featured-card">
-      <img src="images/burgers/specialburger2.png" alt="">
-      <div class="card-info">
-        <h3>Special Burger</h3>
-        <span class="price">290 MKD</span>
-      </div>
-    </div>
-    <div class="featured-card">
-      <div class="card-info">
-        <h3>Batak Burger</h3>
-        <span class="price">250 MKD</span>
-      </div>
-    </div>
-    <div class="featured-card">
-      <div class="card-info">
-        <h3>Kajmak Burger</h3>
-        <span class="price">250 MKD</span>
-      </div>
-    </div>
-    <div class="featured-card">
-      <div class="card-info">
-        <h3>Double Cheese Burger</h3>
-        <span class="price">250 MKD</span>
-      </div>
-    </div>
-  </div>
-
-  <nav class="category">
-    <p class="categorys active" data-target="burgers">Burgers</p>
-    <p class="categorys" data-target="drinks">Drinks</p>
-    <p class="categorys" data-target="extras">Extras</p>
-  </nav>
-
-  <main>
-  <section id="burgers" class="category-section active">
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/classic.jpg" alt="Classic Burger" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Classic Burger</h2>
-        <p class="price">200 MKD</p>
+  <!-- ============ HEADER: the top half of the badge ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-bar">
+      <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:a11y.language">
+        <button type="button" class="lang-btn" data-lang="sq" lang="sq" aria-pressed="false" title="Shqip">
+          <img src="images/thumbs/albanian-96.png" alt="" width="96" height="96">
+          <span class="visually-hidden">Shqip</span>
+        </button>
+        <button type="button" class="lang-btn" data-lang="mk" lang="mk" aria-pressed="false" title="Македонски">
+          <img src="images/thumbs/macedonian-96.png" alt="" width="96" height="96">
+          <span class="visually-hidden">Македонски</span>
+        </button>
+        <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="true" title="English">
+          <img src="images/thumbs/english-96.png" alt="" width="96" height="96">
+          <span class="visually-hidden">English</span>
+        </button>
       </div>
     </div>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/chicken.jpg" alt="Classic Burger" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Chicken Burger</h2>
-        <p class="price">240 MKD</p>
-      </div>
-    </div>
+    <div class="container header-badge">
+      <svg class="bun bun--top" viewBox="-8 -8 706 301" aria-hidden="true" focusable="false">
+        <path class="bun-shape" d="M0 250C0 92 150 0 345 0s345 92 345 250v15c0 11-9 20-20 20H20c-11 0-20-9-20-20Z"/>
+        <g class="sesame">
+          <circle cx="200" cy="113" r="9"/>
+          <circle cx="300" cy="114" r="20"/>
+          <circle cx="373" cy="100" r="9"/>
+          <circle cx="521" cy="128" r="14"/>
+          <circle cx="452" cy="137" r="9"/>
+          <circle cx="383" cy="168" r="14"/>
+          <circle cx="228" cy="162" r="14"/>
+          <circle cx="141" cy="200" r="9"/>
+          <circle cx="304" cy="206" r="20"/>
+          <circle cx="470" cy="195" r="20"/>
+          <circle cx="543" cy="188" r="9"/>
+        </g>
+      </svg>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/batak.jpg" alt="Batak Burger" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Batak Burger</h2>
-        <p class="price">240 MKD</p>
-      </div>
-    </div>
+      <h1 class="wordmark">
+        <span class="wordmark-burger">Burger</span>
+        <span class="wordmark-zone">Zone</span>
+      </h1>
+      <p class="tagline">kebap &amp; grill</p>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/cheese.jpg" alt="Cheese Burger" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Cheese Burger</h2>
-        <p class="price">220 MKD</p>
+      <div class="header-actions">
+        <a class="btn btn--bun" href="https://wolt.com/en/mkd/skopje/restaurant/burger-zonesk" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="cta.wolt">Order on Wolt</span>
+          <span class="visually-hidden" data-i18n="a11y.newTab">(opens in a new tab)</span>
+        </a>
+        <a class="btn btn--line-light" href="#locations" data-i18n="cta.locations">Locations</a>
       </div>
     </div>
+  </header>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/double-cheese.jpg" alt="Double Cheese Burger" class="section-image">
+  <main id="main">
+    <!-- ============ FEATURED ============ -->
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <h2 class="section-title" id="featured-title" data-i18n="featured.title">Featured burgers</h2>
       </div>
-      <div class="section-right">
-        <h2 class="item-name">Double Cheese Burger</h2>
-        <p class="price">360 MKD</p>
-      </div>
-    </div>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/kajmak.jpg" alt="Kajmak Burger" class="section-image">
+      <div class="featured-strip" tabindex="0" role="region" aria-labelledby="featured-title">
+        <article class="feature">
+          <img src="images/thumbs/featured-special.jpg" alt="" width="720" height="576">
+          <h3 class="feature-name">Special Burger</h3>
+          <p class="price">290 <span data-i18n="currency">MKD</span></p>
+        </article>
+        <article class="feature">
+          <img src="images/thumbs/featured-batak.jpg" alt="" width="720" height="576" loading="lazy" decoding="async">
+          <h3 class="feature-name">Batak Burger</h3>
+          <!-- TODO: VERIFY — old featured card said 250 MKD, menu says 240 MKD. Using menu price. -->
+          <p class="price">240 <span data-i18n="currency">MKD</span></p>
+        </article>
+        <article class="feature">
+          <img src="images/thumbs/featured-kajmak.jpg" alt="" width="720" height="576" loading="lazy" decoding="async">
+          <h3 class="feature-name">Kajmak Burger</h3>
+          <!-- TODO: VERIFY — old featured card said 250 MKD, menu says 240 MKD. Using menu price. -->
+          <p class="price">240 <span data-i18n="currency">MKD</span></p>
+        </article>
+        <article class="feature">
+          <img src="images/thumbs/featured-double-cheese.jpg" alt="" width="720" height="576" loading="lazy" decoding="async">
+          <h3 class="feature-name">Double Cheese Burger</h3>
+          <!-- TODO: VERIFY — old featured card said 250 MKD, menu says 360 MKD. Using menu price. -->
+          <p class="price">360 <span data-i18n="currency">MKD</span></p>
+        </article>
       </div>
-      <div class="section-right">
-        <h2 class="item-name">Kajmak Burger</h2>
-        <p class="price">240 MKD</p>
-      </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/sharska.jpg" alt="Sharska Burger" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Sharska Burger</h2>
-        <p class="price">300 MKD</p>
-      </div>
-    </div>
+    <!-- ============ MENU ============ -->
+    <section id="menu" class="menu" aria-labelledby="menu-title">
+      <h2 class="visually-hidden" id="menu-title" data-i18n="menu.title">Menu</h2>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/special.jpg" alt="Special Burger" class="section-image">
+      <div class="category-bar">
+        <div class="container">
+          <div class="category" role="tablist" aria-label="Menu categories" data-i18n-attr="aria-label:a11y.categories">
+            <button type="button" class="categorys active" role="tab" id="tab-burgers" aria-controls="burgers" aria-selected="true" data-target="burgers" data-i18n="tab.burgers">Burgers</button>
+            <button type="button" class="categorys" role="tab" id="tab-drinks" aria-controls="drinks" aria-selected="false" tabindex="-1" data-target="drinks" data-i18n="tab.drinks">Drinks</button>
+            <button type="button" class="categorys" role="tab" id="tab-extras" aria-controls="extras" aria-selected="false" tabindex="-1" data-target="extras" data-i18n="tab.extras">Extras</button>
+          </div>
+        </div>
       </div>
-      <div class="section-right">
-        <h2 class="item-name">Special Burger</h2>
-        <p class="price">290 MKD</p>
-      </div>
-    </div>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/suxhuk.jpg" alt="Suxhuk Burger" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Suxhuk Burger</h2>
-        <p class="price">240 MKD</p>
-      </div>
-    </div>
+      <div class="container">
+        <!-- Burgers & kebap -->
+        <div id="burgers" class="category-section active" role="tabpanel" aria-labelledby="tab-burgers" tabindex="0">
+          <ul class="dish-list">
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/classic-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Classic Burger</h3>
+              <p class="price">200 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/chicken-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Chicken Burger</h3>
+              <p class="price">240 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/batak-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Batak Burger</h3>
+              <p class="price">240 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/cheese-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Cheese Burger</h3>
+              <p class="price">220 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/double-cheese-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Double Cheese Burger</h3>
+              <p class="price">360 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/kajmak-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Kajmak Burger</h3>
+              <p class="price">240 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/sharska-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Sharska Burger</h3>
+              <p class="price">300 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/special-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Special Burger</h3>
+              <p class="price">290 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/suxhuk-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Suxhuk Burger</h3>
+              <p class="price">240 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <!-- TODO: VERIFY — image file is "10Xkebap"; confirm it shows the "Kebap Pomfrit" dish. -->
+              <img class="dish-img" src="images/thumbs/10Xkebap-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Kebap Pomfrit</h3>
+              <p class="price">320 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/kebap-kajmak-ajvar-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Kebap Kajmak Ajvar</h3>
+              <p class="price">340 <span data-i18n="currency">MKD</span></p>
+            </li>
+          </ul>
+        </div>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/10Xkebap.jpg" alt="10X Kebap" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Kebap Pomfrit</h2>
-        <p class="price">320 MKD</p>
-      </div>
-    </div>
+        <!-- Drinks -->
+        <div id="drinks" class="category-section" role="tabpanel" aria-labelledby="tab-drinks" tabindex="0" hidden>
+          <ul class="dish-list">
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/pepsi-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Pepsi</h3>
+              <p class="price">70 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/gazoza-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Gazoza</h3>
+              <p class="price">70 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/miranda-orange-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Mirinda Orange</h3>
+              <p class="price">70 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/miranda-lemon-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Mirinda Lemon</h3>
+              <p class="price">70 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/sutash-ayran-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Sutash Ayran</h3>
+              <p class="price">70 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish dish--no-img">
+              <!-- TODO: VERIFY — no water photo in the project. Add images/temp/uje.jpg and a thumbnail when available. -->
+              <h3 class="dish-name">Uje</h3>
+              <p class="price">60 <span data-i18n="currency">MKD</span></p>
+            </li>
+          </ul>
+        </div>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/kebap-kajmak-ajvar.jpg" alt="Kebap+Kajmak+Ajvar" class="section-image">
+        <!-- Extras -->
+        <div id="extras" class="category-section" role="tabpanel" aria-labelledby="tab-extras" tabindex="0" hidden>
+          <ul class="dish-list">
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/shopska-salata-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Shopska Salata</h3>
+              <p class="price">100 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/taratur-salata-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Taratur Salata</h3>
+              <p class="price">100 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/pomfit-porcia-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <!-- TODO: VERIFY — was "Pomfit Porcia" (typo). Corrected to "Pomfrit"; confirm spelling. -->
+              <h3 class="dish-name">Pomfrit Porcia</h3>
+              <p class="price">100 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/piperka-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Piperka</h3>
+              <p class="price">20 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/andalus-sos-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Andalus Sos</h3>
+              <p class="price">20 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/samurai-sos-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Samurai Sos</h3>
+              <p class="price">20 <span data-i18n="currency">MKD</span></p>
+            </li>
+            <li class="dish">
+              <img class="dish-img" src="images/thumbs/top-kajmak-240.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+              <h3 class="dish-name">Top Kajmak</h3>
+              <p class="price">40 <span data-i18n="currency">MKD</span></p>
+            </li>
+          </ul>
+        </div>
       </div>
-      <div class="section-right">
-        <h2 class="item-name">Kebap Kajmak Ajvar</h2>
-        <p class="price">340 MKD</p>
-      </div>
-    </div>
-  </section>
-  
-  <section id="drinks" class="category-section">
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/pepsi.jpg" alt="Pepsi" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Pepsi</h2>
-        <p class="price">70 MKD</p>
-      </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/gazoza.jpg" alt="Gazoza" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Gazoza</h2>
-        <p class="price">70 MKD</p>
-      </div>
-    </div>
+    <!-- ============ LOCATIONS ============ -->
+    <section id="locations" class="locations" aria-labelledby="locations-title">
+      <div class="container">
+        <h2 class="section-title" id="locations-title" data-i18n="locations.title">Our locations</h2>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/miranda-orange.jpg" alt="Classic Burger" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Mirinda Orange</h2>
-        <p class="price">70 MKD</p>
-      </div>
-    </div>
+        <div class="location-list">
+          <article class="location">
+            <h3 class="location-area" data-i18n="loc1.area">Čair</h3>
+            <p class="location-branch">Burger Zone</p>
+            <!-- TODO: VERIFY — street number for Cvetan Dimov location. -->
+            <p class="location-address" data-i18n="loc1.address">Cvetan Dimov, Čair, Skopje</p>
+            <!-- TODO: VERIFY — opening hours for this location. -->
+            <div class="location-actions">
+              <a class="btn btn--bun" href="tel:+38976240400">
+                <span class="visually-hidden" data-i18n="a11y.call">Call</span>
+                <span class="phone">076/240-400</span>
+              </a>
+              <a class="btn btn--line" href="https://maps.app.goo.gl/f3i2xzt2sgySahGx5" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="cta.directions">Directions</span>
+                <span class="visually-hidden" data-i18n="a11y.newTab">(opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/miranda-lemon.jpg" alt="Mirinda Lemon" class="section-image">
+          <article class="location">
+            <h3 class="location-area" data-i18n="loc2.area">Center</h3>
+            <p class="location-branch">Burger Zone 2</p>
+            <!-- TODO: VERIFY — street number on Bulevard Goce Delčev. -->
+            <p class="location-address" data-i18n="loc2.address">Bulevard Goce Delčev, Skopje</p>
+            <!-- TODO: VERIFY — opening hours for this location. -->
+            <div class="location-actions">
+              <a class="btn btn--bun" href="tel:+38971444800">
+                <span class="visually-hidden" data-i18n="a11y.call">Call</span>
+                <span class="phone">071/444-800</span>
+              </a>
+              <a class="btn btn--line" href="https://maps.app.goo.gl/qDy3hxduJ9qxfyGR7" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="cta.directions">Directions</span>
+                <span class="visually-hidden" data-i18n="a11y.newTab">(opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
+        </div>
       </div>
-      <div class="section-right">
-        <h2 class="item-name">Mirinda Lemon</h2>
-        <p class="price">70 MKD</p>
-      </div>
-    </div>
+    </section>
+  </main>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/sutash-ayran.jpg" alt="Sutash Ayran" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Sutash Ayran</h2>
-        <p class="price">70 MKD</p>
-      </div>
-    </div>
+  <!-- ============ FOOTER: the bottom half of the badge ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <section class="order" aria-labelledby="order-title">
+        <h2 class="order-title" id="order-title" data-i18n="order.title">Order delivery</h2>
+        <p class="order-text" data-i18n="order.text">Get Burger Zone delivered to your door with Wolt.</p>
+        <div class="order-actions">
+          <a class="btn btn--bun" href="https://wolt.com/en/mkd/skopje/restaurant/burger-zonesk" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="cta.wolt">Order on Wolt</span>
+            <span class="visually-hidden" data-i18n="a11y.newTab">(opens in a new tab)</span>
+          </a>
+          <a class="btn btn--line-light" href="https://www.instagram.com/burger_zone_grill/" target="_blank" rel="noopener noreferrer">
+            <span>@burger_zone_grill</span>
+            <span class="visually-hidden"> — Instagram</span>
+            <span class="visually-hidden" data-i18n="a11y.newTab">(opens in a new tab)</span>
+          </a>
+        </div>
+      </section>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/miranda-lemon.jpg" alt="Mirinda Lemon" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Uje</h2>
-        <p class="price">60 MKD</p>
-      </div>
-    </div>
-  </section>
-  
-  <section id="extras" class="category-section">
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/shopska-salata.jpg" alt="Shopska Salata" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Shopska Salata</h2>
-        <p class="price">100 MKD</p>
-      </div>
-    </div>
-    
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/taratur-salata.jpg" alt="Taratur Salata" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Taratur Salata</h2>
-        <p class="price">100 MKD</p>
-      </div>
-    </div>
+      <svg class="bun bun--bottom" viewBox="-8 -8 706 176" aria-hidden="true" focusable="false">
+        <path class="bun-shape" d="M20 0h90c30 0 50 30 80 30s50-30 80-30h400c11 0 20 9 20 20v30c0 60-60 110-160 110H180C70 160 0 110 0 50V20C0 9 9 0 20 0Z"/>
+        <path class="bun-drip" d="M368 -6v64a10 10 0 0 0 20 0v-64Z"/>
+      </svg>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/pomfit-porcia.jpg" alt="Pomfit Porcia" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Pomfit Porcia</h2>
-        <p class="price">100 MKD</p>
-      </div>
+      <p class="footer-copy">
+        <img class="footer-logo" src="images/thumbs/logo-192.jpg" alt="Burger Zone — Kebap &amp; Grill" width="192" height="192" loading="lazy" decoding="async">
+        <span data-i18n="footer.copy">© Burger Zone — Kebap &amp; Grill, Skopje</span>
+      </p>
     </div>
+  </footer>
 
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/piperka.jpg" alt="Piperka" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Piperka</h2>
-        <p class="price">20 MKD</p>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/andalus-sos.jpg" alt="Andalus Sos" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Andalus Sos</h2>
-        <p class="price">20 MKD</p>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/samurai-sos.jpg" alt="Samurai Sos" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Samurai Sos</h2>
-        <p class="price">20 MKD</p>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-left">
-        <img src="images/temp/top-kajmak.jpg" alt="Top Kajmak" class="section-image">
-      </div>
-      <div class="section-right">
-        <h2 class="item-name">Top Kajmak</h2>
-        <p class="price">40 MKD</p>
-      </div>
-    </div>
-  </section>
-</main>
-
-  <script src="main.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="main.js" defer></script>
 </body>
 </html>

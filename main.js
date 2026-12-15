@@ -36,7 +36,8 @@
       'loc1.address': 'Cvetan Dimov, Čair, Skopje',
       'loc2.area': 'Center',
       'loc2.address': 'Bulevard Goce Delčev, Skopje',
-      'footer.copy': '© Burger Zone — Kebap & Grill, Skopje'
+      'footer.copy': '© Burger Zone — Kebap & Grill, Skopje',
+      'footer.madeBy': 'Website by'
     },
 
     mk: {
@@ -63,7 +64,8 @@
       'loc1.address': 'Цветан Димов, Чаир, Скопје',
       'loc2.area': 'Центар',
       'loc2.address': 'Булевар Гоце Делчев, Скопје',
-      'footer.copy': '© Burger Zone — Kebap & Grill, Скопје'
+      'footer.copy': '© Burger Zone — Kebap & Grill, Скопје',
+      'footer.madeBy': 'Веб-страница од'
     },
 
     sq: {
@@ -90,7 +92,8 @@
       'loc1.address': 'Cvetan Dimov, Çair, Shkup',
       'loc2.area': 'Qendër',
       'loc2.address': 'Bulevardi Goce Dellçev, Shkup',
-      'footer.copy': '© Burger Zone — Kebap & Grill, Shkup'
+      'footer.copy': '© Burger Zone — Kebap & Grill, Shkup',
+      'footer.madeBy': 'Faqja nga'
     }
   });
 

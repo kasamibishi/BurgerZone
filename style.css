@@ -560,6 +560,36 @@ h1, h2, h3 { line-height: 1.15; }
   clip-path: circle(48.5% at 50% 50%);
 }
 
+/* ---------- Watermark: made by Kasio Digital ---------- */
+.made-by {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: var(--tap);
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--on-black-soft);
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.made-by strong { font-weight: 700; color: var(--paper); }
+
+.made-by:hover,
+.made-by:focus-visible { opacity: 1; }
+
+.made-by:hover strong,
+.made-by:focus-visible strong { color: #00D5FF; }
+
+.made-by:focus-visible { outline: 2px solid #00D5FF; outline-offset: 2px; border-radius: 4px; }
+
+.made-by-mark {
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
 /* ---------- Motion safety ---------- */
 @media (prefers-reduced-motion: reduce) {
   *,
